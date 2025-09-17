@@ -106,12 +106,12 @@
             <legend>Personal Details</legend>
             <div class="form-grid">
                 <div class="form-group">
-                    <label for="full Name">Full Name:</label>
-                    <input type="text" id="fullName" required>
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" required>
                 </div>
                 <div class="form-group">
                     <label for="dob">Date of Birth (DOB):</label>
-                    <input type="date" id="dob" required>
+                    <input type="date" id="dob" name="dob" required>
                 </div>
                 <div class="form-group">
                     <label>Gender:</label>
@@ -123,19 +123,19 @@
                 </div>
                  <div class="form-group">
                     <label for="caste">Caste:</label>
-                    <input type="text" id="caste" required>
+                    <input type="text" id="caste" name="caste" required>
                 </div>
                 <div class="form-group">
                     <label for="aadharNo">Aadhar No.:</label>
-                    <input type="text" id="aadharNo" pattern="\d{12}" title="12-digit Aadhar number" required>
+                    <input type="text" id="aadharNo" pattern="\d{12}" title="12-digit Aadhar number" name="aadharNo" required>
                 </div>
                  <div class="form-group">
                     <label for="height">Height (cm):</label>
-                    <input type="number" id="height" required>
+                    <input type="number" id="height" name="height" required>
                 </div>
                  <div class="form-group">
                     <label for="weight">Weight (kg):</label>
-                    <input type="number" id="weight" required>
+                    <input type="number" id="weight" name="weight" required>
                 </div>
             </div>
         </fieldset>
@@ -145,11 +145,11 @@
             <div class="form-grid">
                 <div class="form-group">
                     <label for="enrolmentNo">Enrolment No.:</label>
-                    <input type="text" id="enrolmentNo" required>
+                    <input type="text" id="enrolmentNo" name="enrolmentNo" required>
                 </div>
                 <div class="form-group">
                     <label for="branch">Branch/Department:</label>
-                    <select id="branch" required>
+                    <select id="branch" name="branch" required>
                         <option value="">--Select Branch--</option>
                         <option value="Computer Engineering">Computer Engineering</option>
                         <option value="Mechanical Engineering">Mechanical Engineering</option>
@@ -160,19 +160,19 @@
                 </div>
                 <div class="form-group">
                     <label for="contactNo">Contact No.:</label>
-                    <input type="tel" id="contactNo" pattern="[0-9]{10}" title="10-digit mobile number" required>
+                    <input type="tel" id="contactNo" pattern="[0-9]{10}" title="10-digit mobile number" name="contactNo" required>
                 </div>
                 <div class="form-group">
                     <label for="altContactNo">Alternate Contact No.:</label>
-                    <input type="tel" id="altContactNo" pattern="[0-9]{10}" title="10-digit mobile number">
+                    <input type="tel" id="altContactNo" pattern="[0-9]{10}" title="10-digit mobile number" name="altContactNo" required>
                 </div>
                  <div class="form-group">
                     <label for="email">Email:</label>
-                    <input type="email" id="email" required>
+                    <input type="email" id="email" name="email" required>
                 </div>
                 <div class="form-group" style="grid-column: 1 / -1;">
                     <label for="homeAddress">Home Address:</label>
-                    <textarea id="homeAddress" rows="3" required></textarea>
+                    <textarea id="homeAddress" rows="3" name="homeAddress" required></textarea>
                 </div>
             </div>
         </fieldset>
@@ -182,47 +182,47 @@
              <div class="form-grid">
                  <div class="form-group">
                     <label for="passingYear">Passing Year:</label>
-                    <input type="number" id="passingYear" min="2000" max="2099" step="1" required>
+                    <input type="number" id="passingYear" min="2000" max="2099" step="1" name="passingYear" required>
                 </div>
                 <div class="form-group">
                     <label for="ssc">SSC %:</label>
-                    <input type="number" id="ssc" step="0.01" min="0" max="100" required>
+                    <input type="number" id="ssc" step="0.01" min="0" max="100" name="ssc" required>
                 </div>
                 <div class="form-group">
                     <label for="hsc">HSC %:</label>
-                    <input type="number" id="hsc" step="0.01" min="0" max="100">
+                    <input type="number" id="hsc" step="0.01" min="0" max="100" name="hsc">
                 </div>
                 <div class="form-group">
                     <label for="sem1">Semester 1 %:</label>
-                    <input type="number" id="sem1" step="0.01" min="0" max="100" required>
+                    <input type="number" id="sem1" step="0.01" min="0" max="100" name="sem1" required>
                 </div>
                  <div class="form-group">
                     <label for="sem2">Semester 2 %:</label>
-                    <input type="number" id="sem2" step="0.01" min="0" max="100" required>
+                    <input type="number" id="sem2" step="0.01" min="0" max="100" name="sem2" required>
                 </div>
                  <div class="form-group">
                     <label for="sem3">Semester 3 %:</label>
-                    <input type="number" id="sem3" step="0.01" min="0" max="100" required>
+                    <input type="number" id="sem3" step="0.01" min="0" max="100" name="sem3" required>
                 </div>
                  <div class="form-group">
                     <label for="sem4">Semester 4 %:</label>
-                    <input type="number" id="sem4" step="0.01" min="0" max="100" required>
+                    <input type="number" id="sem4" step="0.01" min="0" max="100" name="sem4" required>
                 </div>
                  <div class="form-group">
                     <label for="sem5">Semester 5 %:</label>
-                    <input type="number" id="sem5" step="0.01" min="0" max="100" required>
+                    <input type="number" id="sem5" step="0.01" min="0" max="100" name="sem5" required>
                 </div>
                  <div class="form-group">
                     <label for="sem6">Semester 6 %:</label>
-                    <input type="number" id="sem6" step="0.01" min="0" max="100" required>
+                    <input type="number" id="sem6" step="0.01" min="0" max="100" name="sem6" required>
                 </div>
                  <div class="form-group">
                     <label for="cgpa">Diploma Final CGPA:</label>
-                    <input type="number" id="cgpa" step="0.01" min="0" max="10" required>
+                    <input type="number" id="cgpa" step="0.01" min="0" max="10" name="cgpa" required>
                 </div>
                  <div class="form-group">
                     <label for="cpi">Diploma Final CPI / %:</label>
-                    <input type="number" id="cpi" step="0.01" min="0" max="100" required>
+                    <input type="number" id="cpi" step="0.01" min="0" max="100" name="cpi" required>
                 </div>
              </div>
         </fieldset>
@@ -241,7 +241,7 @@
   <p id="msg"></p>
 
   <script>
-    const scriptURL = "https://script.google.com/macros/s/AKfycbwZUaSInm63hE4_Lf2CpDT2eyNk6onVne9CxTUswdptlpsxhHEaTcukGMGchLLtabA/exec";  // <-- replace with Apps Script URL
+    const scriptURL = "https://script.google.com/macros/s/AKfycbz0h7etHLfdZVdiXsv6cqnwcQyaLgD6jD0rlpsw4bt_XXgXIEu9VUDAHJCwwKj0zgL_/exec";  // <-- replace with Apps Script URL
     const form = document.getElementById("studentForm");
     const msg = document.getElementById("msg");
 
